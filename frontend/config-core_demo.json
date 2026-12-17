@@ -7,6 +7,21 @@
         "order": ["order-basket-action-menu"]
       }
     }
+    "logo": {
+      "src": "logo.png",
+      "alt": "Logo"
+    }
+  },
+  "@openmrs/esm-login-app": {
+    "logo": {
+      "src": "logo.png",
+      "alt": "Logo"
+    },
+  "@openmrs/esm-primary-navigation-app": {
+    "logo": {
+      "src": "logo.png",
+      "alt": "Logo"
+    }
   },
   "@openmrs/esm-ward-app": {
     "extensionSlots": {
@@ -19,6 +34,8 @@
     "labTableColumns": ["name", "patientId", "urgency", "age", "sex", "totalOrders", "action"]
   },
   "@openmrs/esm-styleguide": {
-    "Brand color #1": "#005d5d"
+    "Brand color #1": "#007BBA",
+    "Brand color #2": "#28A745",
+    "Brand color #3": "#0A2F4A"
   }
 }
